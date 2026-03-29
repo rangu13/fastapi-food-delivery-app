@@ -99,7 +99,6 @@ Error handling
 Real-world workflow implementation
 
 ----------------------------------------------------------------------------------------------------------------------------
-Acknowledgement
 Grateful for the learning opportunity at Innomatics Research Labs.
 ----------------------------------------------------------------------------------------------------------------------------
 Author
